@@ -62,7 +62,7 @@ class AudioService {
   }
 
   Future<PlatformFile?> pickAudioFile() async {
-    final result = await FilePicker.platform.pickFiles(
+    final result = await FilePicker.pickFiles(
       type: FileType.custom,
       allowedExtensions: supportedAudioExtensions,
     );
