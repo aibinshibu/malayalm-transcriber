@@ -32,6 +32,7 @@ jobs:
             cp /tmp/flutter_skel/android/gradlew.bat android/gradlew.bat
             mkdir -p android/gradle/wrapper
             cp /tmp/flutter_skel/android/gradle/wrapper/gradle-wrapper.jar android/gradle/wrapper/gradle-wrapper.jar
+            cp /tmp/flutter_skel/android/gradle/wrapper/gradle-wrapper.properties android/gradle/wrapper/gradle-wrapper.properties
           fi
       - run: flutter pub get
       - run: flutter analyze --no-fatal-infos
