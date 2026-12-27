@@ -57,9 +57,9 @@ void _work((SendPort, String, String, double) job) {
       so.OfflineRecognizerConfig(
         model: so.OfflineModelConfig(
           nemoCtc: so.OfflineNemoEncDecCtcModelConfig(
-            model: '$root/model.int8.onnx',
+            model: '$root/ml_model.onnx',
           ),
-          tokens: '$root/tokens.txt',
+          tokens: '$root/ml_tokens.txt',
           numThreads: 2,
           debug: false,
           provider: 'cpu',
