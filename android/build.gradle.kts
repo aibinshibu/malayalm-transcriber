@@ -18,6 +18,16 @@ subprojects {
     val newSubprojectBuildDir: Directory = newBuildDir.dir(project.name)
     project.layout.buildDirectory.value(newSubprojectBuildDir)
 }
+
+// Fix: file_picker 11 skips the Kotlin plugin on AGP 9, so apply it here
+subprojects {
+    if (name == "file_picker") {
+        pluginManager.withPlugin("com.android.library") {
+            apply(plugin = "org.jetbrains.kotlin.android")
+        }
+    }
+}
+
 subprojects {
     project.evaluationDependsOn(":app")
 }
