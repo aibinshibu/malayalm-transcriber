@@ -35,3 +35,10 @@ const List<ModelAsset> malayalamModelAssets = [
     displayName: 'Silero Voice Activity Detector',
   ),
 ];
+
+/// Returns true when every required model file exists under [rootDir].
+bool areModelsReady(String rootDir) {
+  return malayalamModelAssets.every(
+    (asset) => File('$rootDir/${asset.fileName}').existsSync(),
+  );
+}
