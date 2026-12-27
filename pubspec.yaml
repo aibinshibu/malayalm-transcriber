@@ -1,0 +1,30 @@
+name: malayalam_transcriber
+description: Offline Malayalam speech-to-text transcriber powered by IndicConformer and Silero VAD via sherpa-onnx.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.5.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  dio: ^5.7.0
+  ffmpeg_kit_flutter_new_audio: '>=2.0.0 <5.0.0'
+  file_picker: ^8.1.0
+  flutter_foreground_task: ^9.1.0
+  path_provider: ^2.1.4
+  record: ^6.0.0
+  share_plus: ^10.0.0
+  sherpa_onnx: '>=1.12.0 <3.0.0'
+  sqflite: ^2.4.0
+  wakelock_plus: ^1.2.8
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
