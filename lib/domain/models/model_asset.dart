@@ -13,17 +13,18 @@ class ModelAsset {
   final String displayName;
 }
 
+
 const String indicConformerBaseUrl =
-    'https://huggingface.co/parismitaglobalsolutions/indicconformer-sherpa-onnx/resolve/main';
+    'https://huggingface.co/jeswinjestin/sherpa-onnx-nemo-ctc-indicconformer-malayalam/resolve/main';
 
 const List<ModelAsset> malayalamModelAssets = [
   ModelAsset(
-    fileName: 'model.int8.onnx',
-    url: '$indicConformerBaseUrl/ml/model.int8.onnx',
+    fileName: 'ml_model.onnx',
+    url: '$indicConformerBaseUrl/model.onnx',
     displayName: 'Malayalam Conformer Model',
   ),
   ModelAsset(
-    fileName: 'tokens.txt',
+    fileName: 'ml_tokens.txt',
     url: '$indicConformerBaseUrl/tokens.txt',
     displayName: 'Vocabulary Tokens',
   ),
@@ -34,10 +35,3 @@ const List<ModelAsset> malayalamModelAssets = [
     displayName: 'Silero Voice Activity Detector',
   ),
 ];
-
-/// Returns true when every required ONNX model and token file exists under [rootDir].
-bool areModelsReady(String rootDir) {
-  return malayalamModelAssets.every(
-    (asset) => File('$rootDir/${asset.fileName}').existsSync(),
-  );
-}
